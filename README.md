@@ -1,15 +1,15 @@
-<h1 align="center">Hi 👋, I'm Alvaro</h1>
-<h3 align="center">Programmer | Tech Enthusiast</h3>
-<p align="center">I am Argentine :argentina:, and I have been programming since 2019 in different languages. :computer:</p>
+<img src="https://alvaromalvestiti.com/banner.jpg" alt="Alvaro Malvestiti, AI Engineer" width="100%" />
 
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alvaarom&layout=compact" />
-</p>
+# Alvaro Malvestiti
 
-<h3 align="center">¿Queres saber mas sobre mi?</h3>
+**AI Engineer · Full stack developer** · Buenos Aires, Argentina
 
-<p align="center" gap="2">
-  <a href="https://www.linkedin.com/in/alvaromalvestiti/" target="blank">LinkedIn</a>
-  <a href="https://alvaromalvestiti.com" target="blank">Personal WebSite</a>
-  <p align="center"><img src="https://komarev.com/ghpvc/?username=alvaarom&color=red" alt="nitij" />
-</p>
+I turn the requirements of companies and users into production-ready software, without compromising the quality of the final product.
+
+- 8+ years building web, mobile and infrastructure solutions.
+- Focused on applied AI: multi-agent systems, RAG pipelines and conversational assistants for WhatsApp and Telegram.
+- Former Tech Lead. Currently AI Engineer at Glofy.
+
+**Core stack:** Node.js · TypeScript · Python · React · Next.js · React Native · Laravel · PostgreSQL · MongoDB · Docker · AWS
+
+[Website](https://alvaromalvestiti.com) · [LinkedIn](https://www.linkedin.com/in/alvaromalvestiti/) · [Resume (PDF)](https://alvaromalvestiti.com/alvaro-malvestiti-cv-en.pdf)
