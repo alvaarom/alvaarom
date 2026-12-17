@@ -4,11 +4,11 @@
 
 **AI Engineer · Full stack developer** · Buenos Aires, Argentina
 
-I turn the requirements of companies and users into production-ready software, without compromising the quality of the final product.
+I turn what companies and users need into production-ready software, with AI agents and without losing quality.
 
-- 8+ years building web, mobile and infrastructure solutions.
-- Focused on applied AI: multi-agent systems, RAG pipelines and conversational assistants for WhatsApp and Telegram.
-- Former Tech Lead. Currently AI Engineer at Glofy.
+- 8+ years as a full stack developer: web, mobile and infrastructure.
+- Focused on applied AI: multi-agent systems, RAG and assistants for WhatsApp and Telegram.
+- Currently AI Engineer at Glofy.
 
 **Core stack:** Node.js · TypeScript · Python · React · Next.js · React Native · Laravel · PostgreSQL · MongoDB · Docker · AWS
 
