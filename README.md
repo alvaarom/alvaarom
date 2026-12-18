@@ -6,7 +6,7 @@
 
 I turn what companies and users need into production-ready software, with AI agents and without losing quality.
 
-- 8+ years as a full stack developer: web, mobile and infrastructure.
+- Full stack developer since 2020, after two years in infrastructure: backend, web, mobile, servers and cloud.
 - Focused on applied AI: multi-agent systems, RAG and assistants for WhatsApp and Telegram.
 - Currently AI Engineer at Glofy.
 
